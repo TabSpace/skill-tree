@@ -17,3 +17,7 @@
 ## 语音
 
 - ✭ [vuilabs](http://vuilabs.cn/) VUI Labs 提供面向真实语音场景的 Agent 能力
+
+## 剪辑
+
+- [openfilm](https://github.com/openfilm/openfilm) 本地视频剪辑工具
